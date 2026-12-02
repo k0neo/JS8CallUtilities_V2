@@ -1,3 +1,13 @@
+# Unofficial K0NEO maintenance branch
+
+**Original software:** JS8Call Utilities V2 by **Mark Bumstead, M0IAX** — [upstream project](https://github.com/m0iax/JS8CallUtilities_V2). Original authorship, notices, and Git history are preserved. K0NEO's additions and the maintenance plan are described in [MAINTENANCE.md](MAINTENANCE.md). This is **not** an official M0IAX release.
+
+**Licensing:** No explicit upstream license has been located. A GitHub fork and attribution do not by themselves grant general redistribution or relicensing rights. Licensing clarification is pending; no independent packaged release is authorized or offered by this branch.
+
+---
+
+## Original M0IAX README (preserved below)
+
 JS8CallUtils_v2
 
 <b>Note to existing users or users that already have python installed</b>
