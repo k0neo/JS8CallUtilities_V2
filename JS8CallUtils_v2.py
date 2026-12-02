@@ -373,7 +373,7 @@ class MessagePage(Frame):
                 return "Error, no email address is set"
         
         if mode=="SOTA":
-            if self.sotafreq.get()=="" or self.sotaMode.get()=="" or self.sotaref.get()=="" or self.sotaNote=="":
+            if self.sotafreq.get()=="" or self.sotaMode.get()=="" or self.sotaref.get()=="" or self.sotaNote.get()=="":
                 return "Error, please enter a value in all the SOTA Fields."
         else:
             text=self.st.get('1.0', 'end-1c')  # Get all text in widget.
